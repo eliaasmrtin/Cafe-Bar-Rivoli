@@ -1,157 +1,215 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galería de Pinchos - Café Bar Rivoli</title>
+
+    <title>Galería de Pinchos y Barra · Café Bar Rívoli (Soria)</title>
     <meta name="description"
-        content="Descubre nuestra amplia variedad de pinchos caseros. Tortilla, croquetas, chorizo al vino y mucho más.">
+        content="Descubre los pinchos caseros, el vermut del Rívoli, el jamón de los jueves y el ambiente del Café Bar Rívoli en Soria.">
+    <meta name="theme-color" content="#0E3323">
+    <link rel="canonical" href="https://rivolisoria.es/pinchos.html">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="js/tailwind-config.js"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta property="og:title" content="Galería de Pinchos y Barra · Café Bar Rívoli">
+    <meta property="og:description" content="Pinchos caseros, Torreznos de Soria, vermut de la casa y jueves de jamón en Café Bar Rívoli.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rivolisoria.es/pinchos.html">
+    <meta property="og:image" content="https://rivolisoria.es/assets/img/og-rivoli.jpg">
 
-    <!-- Custom Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body class="font-serif bg-beige text-gris leading-relaxed">
+<body>
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
 
-    <!-- Header -->
-    <header class="bg-gradient-to-r from-verde-oscuro to-verde-medio text-white p-4 sticky top-0 z-50 shadow-lg">
-        <nav class="container mx-auto flex justify-between items-center">
-            <a href="index.html" class="text-2xl font-bold text-dorado">Café Rivoli</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-name">Café Rívoli</span>
+            </a>
 
-            <button id="menu-toggle" class="md:hidden text-2xl">
-                <i class="fas fa-bars"></i>
+            <nav class="nav-desktop" aria-label="Navegación principal">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="index.html#vermut">El Vermut</a>
+                <a href="index.html#jamon">Jamón Gratis</a>
+                <a href="index.html#carta">Menú</a>
+                <a href="pinchos.html" class="active">Galería Pinchos</a>
+                <a href="index.html#ubicacion">Horarios y Ubicación</a>
+            </nav>
+
+            <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
             </button>
+        </div>
 
-            <ul id="nav-links" class="hidden md:flex space-x-6">
-                <li><a href="index.html#inicio" class="hover:text-dorado transition-colors">Inicio</a></li>
-                <li><a href="index.html#nosotros" class="hover:text-dorado transition-colors">Nosotros</a></li>
-                <li><a href="index.html#pinchos" class="hover:text-dorado transition-colors">Pinchos</a></li>
-                <li><a href="pinchos.html" class="text-dorado font-bold">Galería Pinchos</a></li>
-                <li><a href="index.html#menu" class="hover:text-dorado transition-colors">Menú</a></li>
-                <li><a href="index.html#contacto" class="hover:text-dorado transition-colors">Contacto</a></li>
+        <nav id="mobile-menu" class="mobile-menu" aria-label="Menú móvil">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#vermut">El Vermut del Rívoli</a></li>
+                <li><a href="index.html#jamon">Jamón Gratis los Jueves</a></li>
+                <li><a href="index.html#carta">La Carta</a></li>
+                <li><a href="pinchos.html">Galería de Pinchos</a></li>
+                <li><a href="index.html#ubicacion">Horarios y Ubicación</a></li>
             </ul>
         </nav>
-
-        <div id="mobile-menu" class="hidden md:hidden">
-            <ul class="flex flex-col items-center space-y-4 py-4">
-                <li><a href="index.html#inicio"
-                        class="block w-full text-center hover:text-dorado transition-colors">Inicio</a></li>
-                <li><a href="index.html#nosotros"
-                        class="block w-full text-center hover:text-dorado transition-colors">Nosotros</a></li>
-                <li><a href="index.html#pinchos"
-                        class="block w-full text-center hover:text-dorado transition-colors">Pinchos</a></li>
-                <li><a href="pinchos.html" class="block w-full text-center text-dorado font-bold">Galería Pinchos</a>
-                </li>
-                <li><a href="index.html#menu"
-                        class="block w-full text-center hover:text-dorado transition-colors">Menú</a></li>
-                <li><a href="index.html#contacto"
-                        class="block w-full text-center hover:text-dorado transition-colors">Contacto</a></li>
-            </ul>
-        </div>
     </header>
 
-    <main>
-        <!-- Hero Section for Pinchos Gallery -->
-        <section class="bg-gradient-to-r from-verde-oscuro to-verde-medio text-white py-20 px-4">
-            <div class="container mx-auto text-center">
-                <h1 class="text-5xl md:text-6xl font-heading font-bold mb-4 text-dorado">Galería de Pinchos</h1>
-                <p class="text-xl md:text-2xl mb-6 italic">Descubre toda nuestra selección de pinchos caseros</p>
-                <nav class="breadcrumb text-sm">
-                    <a href="index.html" class="hover:text-dorado transition-colors"><i class="fas fa-home"></i>
-                        Inicio</a>
-                    <span class="mx-2">/</span>
-                    <span class="text-dorado">Galería de Pinchos</span>
+    <main id="contenido">
+        <section class="sub-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Ruta de navegación">
+                    <a href="index.html">Inicio</a>
+                    <span aria-hidden="true">/</span>
+                    <span>Galería de Pinchos y Barra</span>
                 </nav>
+                <h1>Galería de Pinchos y Barra</h1>
+                <p>
+                    Pinchos elaborados cada día, nuestro vermut, el corte de jamón de los jueves y el ambiente del Rívoli. Pulsa cualquier imagen para ampliarla.
+                </p>
             </div>
         </section>
 
-        <!-- Pinchos Gallery Grid -->
-        <section class="container mx-auto px-4 py-16">
-            <p class="text-center text-lg max-w-3xl mx-auto mb-12">
-                Todos nuestros pinchos están elaborados con ingredientes frescos de primera calidad.
-                Desde los clásicos de toda la vida hasta las especialidades de la casa.
-                ¡Ven a probarlos todos!
-            </p>
+        <section class="section">
+            <div class="container">
+                <div class="pinchos-grid">
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/pincho-cecina-brie.webp" type="image/webp">
+                                <img src="assets/img/pincho-cecina-brie.jpg" alt="Montadito de cecina y queso cremoso en Café Bar Rívoli" width="1200" height="900" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>Montadito de Cecina y Queso</h3>
+                            <p>Pan crujiente con cecina curada y queso fundente.</p>
+                        </div>
+                    </article>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/pincho-tosta-salmon.webp" type="image/webp">
+                                <img src="assets/img/pincho-tosta-salmon.jpg" alt="Tosta gourmet elaborada en Café Bar Rívoli" width="1200" height="900" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>Tosta de la Barra</h3>
+                            <p>Elaboración diaria con ingredientes frescos.</p>
+                        </div>
+                    </article>
 
-                <!-- Pincho 1 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/rivoli 3.jpg" alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/pincho-gambones.webp" type="image/webp">
+                                <img src="assets/img/pincho-gambones.jpg" alt="Gambones a la plancha con limón en Café Bar Rívoli" width="1200" height="913" loading="lazy" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>Gambones a la Plancha</h3>
+                            <p>Recién hechos con sal y un toque de limón.</p>
+                        </div>
+                    </article>
+
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/plato-jamon.webp" type="image/webp">
+                                <img src="assets/img/plato-jamon.jpg" alt="Plato de jamón recién cortado en Café Bar Rívoli" width="914" height="914" loading="lazy" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>Jamón de los Jueves</h3>
+                            <p>Cortado a cuchillo, gratis los jueves con tu consumición.</p>
+                        </div>
+                    </article>
+
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/tabla-quesos.webp" type="image/webp">
+                                <img src="assets/img/tabla-quesos.jpg" alt="Tabla de quesos con vinos tintos en Café Bar Rívoli" width="1080" height="525" loading="lazy" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>Tabla de Quesos</h3>
+                            <p>Ideal para compartir con un Ribera o un Rioja.</p>
+                        </div>
+                    </article>
+
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/vermut-rivoli.webp" type="image/webp">
+                                <img src="assets/img/vermut-rivoli.jpg" alt="Vermut del Café Bar Rívoli con hielo, naranja y aceituna" width="825" height="1100" loading="lazy" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>El Vermut del Rívoli</h3>
+                            <p>Nuestra especialidad, servido frío con naranja y aceituna.</p>
+                        </div>
+                    </article>
+
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/corte-jamon-vicente.webp" type="image/webp">
+                                <img src="assets/img/corte-jamon-vicente.jpg" alt="Vicente cortando jamón en la barra del Café Bar Rívoli" width="1280" height="576" loading="lazy" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>Corte en Directo</h3>
+                            <p>Tradición y buen producto en nuestra barra.</p>
+                        </div>
+                    </article>
+
+                    <article class="pincho-card">
+                        <div class="pincho-card-media">
+                            <picture>
+                                <source srcset="assets/img/combinados-barra.webp" type="image/webp">
+                                <img src="assets/img/combinados-barra.jpg" alt="Ginebras premium y combinados en Café Bar Rívoli" width="450" height="600" loading="lazy" class="gallery-clickable">
+                            </picture>
+                        </div>
+                        <div class="pincho-card-body">
+                            <h3>Copas y Combinados</h3>
+                            <p>Selección de ginebras premium y primeras marcas.</p>
+                        </div>
+                    </article>
                 </div>
 
-                <!-- Pincho 2 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/rivoli 4.jpg" alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
+                <div class="text-center mt-2">
+                    <a href="index.html#ubicacion" class="btn btn-gold">Ven a probarlos al Rívoli</a>
                 </div>
-
-                <!-- Pincho 3 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/rivoli 5.jpg" alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
-                </div>
-
-                <!-- Pincho 4 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/rivoli 1.jpg" alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
-                </div>
-
-                <!-- Pincho 5 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/rivoli 2.jpg" alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
-                </div>
-
-                <!-- Pincho 6 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/Screenshot 2025-11-08 at 16-57-43 Cafe Bar Rivoli (@cafe_bar_rivoli) • Fotos y vídeos de Instagram.png"
-                        alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
-                </div>
-
-                <!-- Pincho 7 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/Screenshot 2025-11-08 at 16-57-54 Cafe Bar Rivoli (@cafe_bar_rivoli) • Fotos y vídeos de Instagram.png"
-                        alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
-                </div>
-
-                <!-- Pincho 8 -->
-                <div class="pincho-card group bg-white rounded-lg shadow-lg overflow-hidden cursor-pointer">
-                    <img src="public/Screenshot 2025-11-08 at 16-58-13 Cafe Bar Rivoli (@cafe_bar_rivoli) • Fotos y vídeos de Instagram.png"
-                        alt="Pincho" class="gallery-clickable w-full h-64 object-cover">
-                </div>
-
-            </div>
-
-
-            <!-- Call to Action -->
-            <div class="text-center mt-16">
-                <p class="text-2xl font-bold text-verde-oscuro mb-6">¿Te hemos abierto el apetito?</p>
-                <a href="index.html#ubicacion" class="cta-primary">
-                    Ven a Visitarnos
-                </a>
             </div>
         </section>
-
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-verde-oscuro text-white text-center py-10 mt-16">
-        <p class="font-bold text-lg">Café Bar Rivoli - Tradición y calidad desde 2001</p>
-        <p>Carretera de Logroño, 37 - 42004 Soria</p>
-        <p>Tel: <a href="tel:639868446" class="hover:text-dorado">639 868 446</a> / <a href="tel:975227420"
-                class="hover:text-dorado">975 22 74 20</a></p>
-        <p class="mt-6 text-sm opacity-80">© 2025 Café Bar Rivoli. Todos los derechos reservados.</p>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom" style="padding-top: 0;">
+                <span>© 2026 Café Bar Rívoli · Carretera de Logroño, 37, Soria</span>
+                <div class="footer-legal">
+                    <a href="index.html">Inicio</a>
+                    <a href="aviso-legal.html">Aviso Legal</a>
+                    <a href="politica-privacidad.html">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
     </footer>
 
-    <!-- JavaScript -->
-    <script src="js/script.js"></script>
-
+    <script src="js/script.js" defer></script>
 </body>
 
 </html>
