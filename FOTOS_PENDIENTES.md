@@ -1,18 +1,21 @@
-# Guía rápida para sustituir o añadir fotos nuevas en `assets/img/`
+# Fotos pendientes de añadir
 
-Todas las imágenes actuales de la web ya son fotos reales del **Café Bar Rívoli**, optimizadas en formato **WebP + JPG** dentro de `assets/img/` (sin enlaces externos a Imgur ni archivos de 3 MB).
+La web está lista para publicar. Quedan **4 huecos marcados con aviso visual** para sustituir en cuanto saques las fotos:
 
-Cuando tengas tus fotos nuevas, solo tienes que sustituir el archivo correspondiente (idealmente en `.webp` y `.jpg`, o pásamelas y las optimizo en 10 segundos):
+1. **Copa de vermut (`index.html` · sección *El vermut del Rívoli*)**
+   - Qué sacar: una copa de vermut del Rívoli apoyada en la barra de madera (con hielo, naranja y aceituna), con el fondo del bar desenfocado (no en cocina).
+   - Formato: horizontal `4:3` (ideal `1200×900` px).
 
-| Archivo actual en `assets/img/` | Dónde aparece | Recomendación si la mejoras |
-| --- | --- | --- |
-| `barra-rivoli.webp` / `.jpg` | Portada (Hero) | Horizontal `1600×1000` o superior, bien iluminada |
-| `vermut-rivoli.webp` / `.jpg` | Sección estrella **El Vermut del Rívoli** | Vertical `4:5` (ej. `900×1125`) — la actual ya es muy buena y nítida |
-| `fachada-rivoli.webp` / `.jpg` | Sección **Sobre Nosotros** | Horizontal `1200×800` (la actual es `654×510`, ganaría mucho una foto nueva en alta resolución) |
-| `corte-jamon-vicente.webp` / `.jpg` | Sección **Jueves de Jamón** | Horizontal `16:9` de Vicente cortando jamón o un buen primer plano |
-| `pincho-cecina-brie`, `pincho-tosta-salmon`, `pincho-gambones` | Sección **Pinchos** y `pinchos.html` | Horizontal `4:3` (`1200×900`). ¡Sería genial añadir una foto real de los **Torreznos de Soria**! |
-| `gintonic-rivoli`, `vino-tinto`, `coctel-barra` | Tira visual bajo **La Carta** | Horizontal `4:3` (`900×675`). Una foto buena de la **terraza** o de **cafés** también quedaría genial |
+2. **Jueves de jamón (`index.html` · sección *Jueves de jamón*)**
+   - Qué sacar: plato de jamón recién cortado en la barra junto a una caña, un vino o un vermut.
+   - Formato: horizontal `4:3` (`1200×900` px).
 
-## Antes de comprar `rivolisoria.es`
-1. Cuando compres el dominio `rivolisoria.es`, añade un archivo `CNAME` en la raíz con `rivolisoria.es` (si publicas en GitHub Pages) o conecta el dominio en Vercel/Cloudflare Pages.
-2. Si más adelante quieres activar analítica sin cookies o Google Analytics, avísame y lo añadimos limpio.
+3. **Copa o vino en barra (`index.html` · bajo *La carta*)**
+   - Qué sacar: un gin tonic en copa balón o una copa de vino tinto servida sobre la barra.
+   - Formato: horizontal `4:3` (`1200×900` px).
+
+4. **Más pinchos (`pinchos.html` · galería)**
+   - Qué sacar: los pinchos y tostas habituales del día sobre la barra o en su plato.
+   - Formato: horizontal `4:3` (`1200×900` px).
+
+Cada foto debe guardarse en `assets/img/` en pareja `.webp` + `.jpg` y enlazarse con `<picture>` indicando su `width` y `height` reales.
